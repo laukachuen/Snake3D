@@ -1,6 +1,12 @@
 #pragma once
 #include "Window.h"
 #include "Timer.h"
+#include "Texture.h"
+#include "Mesh.h"
+#include "Shader.h"
+#include "Camera.h"
+#include "DirectionalLight.h"
+#include "Renderer3D.h"
 
 class App
 {
@@ -23,4 +29,12 @@ private:
 
     Window m_wnd;
     Timer m_timer;
+    Camera m_camera;
+    DirectionalLight m_directionalLight;
+
+    Renderer3D m_renderer3D;
+
+    Mesh m_cubeMesh;
+    Texture m_testTexture;
+    Shader m_testShader;
 };
